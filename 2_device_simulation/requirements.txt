@@ -1,0 +1,12 @@
+# Packages imported by the three notebooks in this folder (Python 3.9 or later).
+# Run inside a Jupyter environment (jupyterlab or notebook) for the ipywidgets/plotly viewers.
+numpy>=2.0          # the archived pickles were written with NumPy 2.x (they reference numpy._core)
+scipy
+pandas
+matplotlib
+scikit-learn        # results: MDS, silhouette
+ipywidgets          # analyze: interactive viewers
+ipython
+plotly              # analyze: Section 4c placement picker
+anywidget           # required by plotly >= 6 inside Jupyter
+fcwt                # analyze: wavelet maps (Section 3c, Section 4f)
