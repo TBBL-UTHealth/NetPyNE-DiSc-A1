@@ -1,4 +1,4 @@
-# Packages imported by the three notebooks in this folder (Python 3.9 or later).
+# Packages imported by the three notebooks and the two supplemental scripts (Python 3.9 or later).
 # Run inside a Jupyter environment (jupyterlab or notebook) for the ipywidgets/plotly viewers.
 numpy>=2.0          # the archived pickles were written with NumPy 2.x (they reference numpy._core)
 scipy
