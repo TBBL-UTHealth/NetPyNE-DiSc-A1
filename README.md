@@ -3,7 +3,9 @@
 Device simulation and cross-device analysis (Figure 4 and Supplement S10) for
 
 > **Biophysical modeling reveals how recording geometry shapes representations of cortical activity**
-> Journal of Neural Engineering, manuscript JNE-111666, under revision.
+> Journal of Neural Engineering. <https://doi.org/10.1088/1741-2552/aecc71>
+>
+> Data archive: <https://doi.org/10.5281/zenodo.22699875>
 
 ## Premise
 
@@ -92,8 +94,11 @@ flowchart LR
   <https://doi.org/10.1016/j.celrep.2023.113378>.
 
 > **Data archive for this repository**
-> Name: *to be added* · Contents: placement maps, per-column and superposed voltages for replicate 1 of
-> every Region on both devices, and the two device lead fields · DOI/URL: *to be added*
+> Name: *In-silico A1 Intracortical Probe Data Associated with "Biophysical modeling reveals how recording
+> geometry shapes representations of cortical activity"* (Zenodo) · Contents: placement maps, per-column
+> and superposed voltages for replicate 1 of every Region on both devices, and the two device lead fields ·
+> DOI: [10.5281/zenodo.22699875](https://doi.org/10.5281/zenodo.22699875) ·
+> URL: <https://zenodo.org/records/22699875>
 
 ## Concepts
 

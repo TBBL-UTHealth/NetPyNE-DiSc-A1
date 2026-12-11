@@ -2,13 +2,21 @@
 
 Díaz-Montiel AA, Willis JA, Unal G, Abrego AM, Kajikawa Y, Mosher JC, Schroeder CE, Dura-Bernal S,
 Seymour JP, Neymotin SA. Biophysical modeling reveals how recording geometry shapes representations of
-cortical activity. Journal of Neural Engineering, manuscript JNE-111666, under revision.
+cortical activity. Journal of Neural Engineering. <https://doi.org/10.1088/1741-2552/aecc71>
 Corresponding author: S. A. Neymotin.
+
+## Data archive
+
+In-silico A1 Intracortical Probe Data Associated with "Biophysical modeling reveals how recording geometry
+shapes representations of cortical activity". Zenodo, version 1.0.
+<https://doi.org/10.5281/zenodo.22699875> (record: <https://zenodo.org/records/22699875>).
+Placement maps, per-column and superposed voltages for replicate 1 of every Region on both devices, and the
+two device lead fields. Cite the archive DOI alongside the paper when using these data.
 
 ## This repository
 
 Device lead-field simulation, multi-column placement and the cross-device analysis (Figure 4 and
-Supplement S10). Cite the manuscript above when using this code.
+Supplement S10). Cite the paper above when using this code.
 
 ## Related work
 
